@@ -1,0 +1,1916 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background: #10151F;
+}
+
+body {
+    background: #10151F;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: clamp(20px, 4vw, 45px)
+             clamp(16px, 4vw, 48px) 25px;
+    box-sizing: border-box;
+}
+
+
+/* PERSONAL HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 12px;
+}
+
+.greeting p {
+    color: #77A9F8;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.greeting h2 {
+    color: #FFFFFF;
+    font-size: 20px;
+    margin: 9px 0;
+}
+
+.greeting span {
+    color: #9CA9BA;
+    font-size: 12px;
+}
+
+.profile-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #263C5C;
+    border: 2px solid #77A9F8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.welcome span {
+    color: #77A9F8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.welcome h1 {
+    font-size: 29px;
+    margin: 12px 0;
+}
+
+.welcome p {
+    color: #9CA9BA;
+    font-size: 13px;
+}
+
+/* DAILY TARGET BUTTON */
+
+.change-target-btn {
+    background: transparent;
+    border: none;
+    color: #77A9F8;
+    font-size: 11px;
+    margin-top: 10px;
+    padding: 0;
+    cursor: pointer;
+}
+
+.change-target-btn:hover {
+    text-decoration: underline;
+}
+
+/* PROGRESS CARD */
+
+.progress-card {
+    background: #1C2635;
+    padding: 22px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+}
+
+.progress-card p {
+    color: #9CA9BA;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.progress-card h1 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.progress-bar {
+    background: #354256;
+    height: 7px;
+    border-radius: 10px;
+}
+
+.progress-fill {
+    background: #77A9F8;
+    width: 68%;
+    height: 7px;
+    border-radius: 10px;
+}
+
+/* FOCUS SECTION */
+
+.focus {
+    background: #263C5C;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+}
+
+.focus h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.focus p {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.focus span {
+    display: block;
+    color: #9CC5FF;
+    font-size: 10px;
+    margin-top: 18px;
+}
+
+/* WORKSPACE */
+
+.workspace h3 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.feature {
+    background: #1C2635;
+    padding: 19px;
+    border-radius: 15px;
+    min-height: 125px;
+}
+
+.feature span {
+    color: #77A9F8;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.feature h4 {
+    font-size: 13px;
+    margin-top: 17px;
+}
+
+.feature p {
+    color: #9CA9BA;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+/* FOOTER */
+
+footer {
+    color: #65748A;
+    font-size: 10px;
+    text-align: center;
+    margin: 35px 0 15px;
+}
+
+
+/* HOVER ANIMATIONS */
+
+.feature,
+.focus {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                background-color 0.25s ease;
+}
+
+.feature:hover,
+.focus:hover {
+    transform: translateY(-5px) scale(1.025);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    background-color: #293B55;
+}
+
+/* MOBILE TOUCH FEEDBACK */
+
+@media (hover: none) {
+    .feature:active,
+    .focus:active {
+        transform: scale(0.97);
+    }
+}
+/* STUDY TIME CARD */
+
+.study-time-card {
+    background: #1C2635;
+    padding: 22px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.study-time-info {
+    flex: 1;
+}
+
+.section-label {
+    color: #9CA9BA;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.study-time-info h2 {
+    color: #FFFFFF;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.study-target {
+    color: #9CA9BA;
+    font-size: 12px;
+}
+
+.study-percentage {
+    display: inline-block;
+    color: #77A9F8;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* CIRCULAR PROGRESS RING */
+
+.progress-ring {
+    width: 115px;
+    height: 115px;
+    position: relative;
+}
+
+.progress-ring svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+
+.progress-ring circle {
+    fill: none;
+    stroke-width: 9;
+}
+
+.ring-background {
+    stroke: #344154;
+}
+
+.ring-progress {
+    stroke: #77A9F8;
+    stroke-linecap: round;
+
+    stroke-dasharray: 314;
+    stroke-dashoffset: 314;
+
+    transition: stroke-dashoffset 0.6s ease;
+}
+
+.ring-text {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.ring-text strong {
+    color: #FFFFFF;
+    font-size: 21px;
+}
+
+.ring-text span {
+    color: #9CA9BA;
+    font-size: 9px;
+    margin-top: 3px;
+}
+
+/* STUDY ACTION BUTTONS */
+
+.study-actions {
+    display: flex;
+    width: 100%;
+    gap: 10px;
+}
+
+.study-actions button {
+    flex: 1;
+    padding: 13px 8px;
+    border: none;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.start-study-btn {
+    background: #77A9F8;
+    color: #10151F;
+}
+
+.history-btn {
+    background: #293B55;
+    color: #FFFFFF;
+}
+
+.history-btn:hover {
+    background: #354B69;
+}
+
+.study-actions button:active {
+    transform: scale(0.96);
+}
+
+/* SMALL SCREEN ADJUSTMENT */
+
+@media (max-width: 380px) {
+    .study-time-card {
+        padding: 17px;
+        gap: 15px;
+    }
+
+    .progress-ring {
+        width: 95px;
+        height: 95px;
+    }
+
+    .study-time-info h2 {
+        font-size: 25px;
+    }
+}
+
+/* BOTTOM NAVIGATION */
+
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    background: #1C2635;
+    padding: 13px 5px;
+
+    border-radius: 18px;
+    margin-top: 30px;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    text-decoration: none;
+    color: #9CA9BA;
+
+    flex: 1;
+    transition: 0.25s ease;
+}
+
+.nav-item span {
+    font-size: 22px;
+}
+
+.nav-item small {
+    font-size: 10px;
+}
+
+.nav-item.active {
+    color: #77A9F8;
+}
+
+.nav-item:active {
+    transform: scale(0.9);
+}
+
+
+/* DAILY TARGET MODAL */
+
+.target-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.target-modal-content {
+    background: #1C2635;
+    width: 100%;
+    max-width: 350px;
+    padding: 25px;
+    border-radius: 20px;
+    color: #FFFFFF;
+}
+
+.target-modal-content h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.target-modal-content p {
+    color: #9CA9BA;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.target-modal-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.target-modal-actions button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+#cancelTarget {
+    background: #344154;
+    color: white;
+}
+
+#saveTarget {
+    background: #77A9F8;
+    color: #10151F;
+    font-weight: bold;
+}
+
+/* ROTARY TIME PICKER */
+
+.target-dials {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.dial-group {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.rotary-dial {
+    width: 100%;
+    max-width: 165px;
+    height: auto;
+    display: block;
+
+    touch-action: none;
+    cursor: grab;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.rotary-dial:active {
+    cursor: grabbing;
+}
+
+.rotary-dial:focus-visible {
+    outline: 2px solid #77A9F8;
+    outline-offset: 4px;
+    border-radius: 50%;
+}
+
+/* DIAL TRACK */
+
+.rotary-dial .track {
+    fill: none;
+    stroke: #344154;
+    stroke-width: 7;
+}
+
+/* ACTIVE ARC */
+
+.rotary-dial .arc {
+    fill: none;
+    stroke: #77A9F8;
+    stroke-width: 7;
+    stroke-linecap: round;
+}
+
+/* MOVING KNOB */
+
+.rotary-dial .knob {
+    fill: #77A9F8;
+    filter: drop-shadow(0 0 8px rgba(119, 169, 248, 0.5));
+}
+
+/* NUMBER DISPLAY */
+
+.rotary-dial .num {
+    fill: #77A9F8;
+    font-size: 40px;
+    font-weight: 600;
+    text-anchor: middle;
+    dominant-baseline: central;
+    font-family: Arial, sans-serif;
+    user-select: none;
+}
+
+/* DIAL LABELS */
+
+.dial-group label {
+    color: #9CA9BA;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 380px) {
+
+    .target-dials {
+        gap: 15px;
+    }
+
+    .rotary-dial {
+        max-width: 135px;
+    }
+
+}
+
+/* LAYOUT FIX */
+
+.target-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.target-modal-content {
+    width: 100%;
+    max-width: 420px;
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.target-dials {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+}
+
+.dial-group {
+    width: 100%;
+    min-width: 0;
+}
+
+.rotary-dial {
+    width: 100%;
+    max-width: 145px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* TABLETS */
+
+@media (min-width: 600px) {
+
+    .app-container {
+        max-width: 900px;
+    }
+
+    .header {
+        margin-bottom: 45px;
+    }
+
+    .greeting h2 {
+        font-size: 24px;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .feature {
+        padding: 24px;
+        min-height: 150px;
+    }
+
+    .feature h4 {
+        font-size: 15px;
+    }
+
+    .feature p {
+        font-size: 13px;
+    }
+
+    .progress-ring {
+        width: 135px;
+        height: 135px;
+    }
+}
+
+
+/* LAPTOPS AND DESKTOPS */
+
+@media (min-width: 1000px) {
+
+    .app-container {
+        max-width: 1200px;
+        padding: 40px 45px;
+    }
+
+    .header {
+        margin-bottom: 50px;
+    }
+
+    .greeting h2 {
+        font-size: 28px;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .progress-card,
+    .focus {
+        margin-bottom: 0;
+    }
+
+    .study-time-card,
+    .workspace {
+        grid-column: 1 / -1;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .feature {
+        min-height: 170px;
+        padding: 25px;
+    }
+
+    .feature h4 {
+        font-size: 16px;
+    }
+
+    .feature p {
+        font-size: 13px;
+    }
+
+    .progress-card {
+        padding: 28px;
+    }
+
+    .focus {
+        padding: 28px;
+    }
+
+    .study-time-card {
+        padding: 30px;
+    }
+
+    .progress-ring {
+        width: 150px;
+        height: 150px;
+    }
+
+    footer {
+        margin-top: 50px;
+    }
+
+}
+
+
+/* SMALL PHONES */
+
+@media (max-width: 400px) {
+
+    .app-container {
+        padding: 20px 14px;
+    }
+
+    .greeting h2 {
+        font-size: 17px;
+    }
+
+    .feature-grid {
+        gap: 10px;
+    }
+
+    .feature {
+        padding: 15px;
+        min-height: 120px;
+    }
+
+    .feature h4 {
+        font-size: 12px;
+    }
+
+    .feature p {
+        font-size: 10px;
+    }
+
+    .target-modal-content {
+        padding: 18px;
+    }
+
+    .rotary-dial {
+        max-width: 125px;
+    }
+
+}
+
+
+/* =====================================
+   DESKTOP SIDEBAR
+===================================== */
+
+.sidebar {
+    display: none;
+}
+
+/* DESKTOP LAYOUT */
+
+@media (min-width: 1000px) {
+
+    body {
+        min-height: 100vh;
+    }
+
+    .app-container {
+        max-width: none;
+        width: 100%;
+        min-height: 100vh;
+        margin-left: 250px;
+        padding: 40px 45px;
+        width: calc(100% - 250px);
+        transition: margin-left 0.3s ease,
+                    width 0.3s ease;
+    }
+
+    /* SIDEBAR */
+
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+
+        width: 250px;
+        padding: 28px 18px;
+
+        background: #151E2C;
+        border-right: 1px solid #263448;
+
+        z-index: 100;
+        transition: width 0.3s ease;
+    }
+
+    .sidebar-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 45px;
+        padding: 0 5px;
+    }
+
+    .sidebar-logo {
+        font-size: 22px;
+        color: #FFFFFF;
+        white-space: nowrap;
+    }
+
+    .sidebar-logo span {
+        color: #77A9F8;
+    }
+
+    .sidebar-toggle {
+        background: #263448;
+        color: #FFFFFF;
+        border: none;
+        border-radius: 8px;
+        width: 34px;
+        height: 34px;
+        cursor: pointer;
+        font-size: 17px;
+    }
+
+    /* NAVIGATION LINKS */
+
+    .sidebar-nav,
+    .sidebar-bottom {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .sidebar-bottom {
+        margin-top: auto;
+    }
+
+    .sidebar-link {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+
+        padding: 13px 12px;
+        border-radius: 10px;
+
+        color: #9CA9BA;
+        text-decoration: none;
+
+        white-space: nowrap;
+        transition: background 0.2s ease,
+                    color 0.2s ease;
+    }
+
+    .sidebar-link:hover {
+        background: #263448;
+        color: #FFFFFF;
+    }
+
+    .sidebar-link.active {
+        background: #263C5C;
+        color: #77A9F8;
+    }
+
+    .sidebar-icon {
+        width: 24px;
+        min-width: 24px;
+        text-align: center;
+        font-size: 21px;
+    }
+
+    .sidebar-text {
+        font-size: 13px;
+    }
+
+    /* HIDE MOBILE NAVIGATION */
+
+    .bottom-nav {
+        display: none;
+    }
+
+    /* COLLAPSED SIDEBAR */
+
+    body.sidebar-collapsed .sidebar {
+        width: 78px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    body.sidebar-collapsed .app-container {
+        margin-left: 78px;
+        width: calc(100% - 78px);
+    }
+
+    body.sidebar-collapsed .sidebar-logo,
+    body.sidebar-collapsed .sidebar-text {
+        display: none;
+    }
+
+    body.sidebar-collapsed .sidebar-header {
+        justify-content: center;
+    }
+
+    body.sidebar-collapsed .sidebar-link {
+        justify-content: center;
+        padding: 13px 5px;
+    }
+
+}
+
+
+/* OVERALL STUDY PROGRESS */
+
+.progress-card {
+    position: relative;
+}
+
+.progress-card h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 12px 0;
+    color: #ffffff;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 9px;
+    background: #263448;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #568DF0, #77A9F8);
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+#overallProgressText {
+    display: block;
+    margin-top: 12px;
+    color: #9CA9BA;
+    font-size: 12px;
+}
+
+.profile-avatar {
+    border: none;
+    font: inherit;
+    cursor: pointer;
+}
+/* PROFILE AVATAR */
+
+.profile-avatar {
+    width: 45px;
+    height: 45px;
+    min-width: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #77A9F8;
+    border-radius: 50%;
+
+    background: #1C2635;
+    color: #77A9F8;
+
+    font-weight: 700;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.profile-avatar:hover {
+    background: #293B55;
+    border-color: #A5C9FF;
+    box-shadow: 0 0 12px rgba(119, 169, 248, 0.25);
+    transform: scale(1.06);
+}
+
+/* SIDEBAR BOTTOM SECTION */
+
+.sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin-top: auto;
+    padding-top: 25px;
+
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.sidebar-bottom .sidebar-link {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.sidebar-bottom i {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+/* =====================================
+   STUDY HISTORY DESIGN
+===================================== */
+
+.history-date-group {
+    background: #1B2637;
+    padding: 16px;
+    border-radius: 14px;
+    margin-bottom: 15px;
+}
+
+.history-date-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.history-date-header h4 {
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.history-date-header span {
+    color: #7BAAF7;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.history-session {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-top: 1px solid #344155;
+}
+
+.history-session-info h5 {
+    color: #FFFFFF;
+    margin-bottom: 5px;
+}
+
+.history-session-info p {
+    color: #9CA9BA;
+    font-size: 12px;
+}
+
+.history-session strong {
+    color: #7BAAF7;
+    font-size: 13px;
+}
+
+.delete-session-btn {
+    background: #3A2630;
+    color: #FF8585;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   DELETE CONFIRMATION MODAL
+===================================== */
+
+.delete-modal-content {
+    text-align: center;
+    max-width: 420px;
+}
+
+.delete-modal-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(239, 68, 68, 0.12);
+    color: #F87171;
+
+    border-radius: 50%;
+}
+
+.delete-modal-icon svg {
+    width: 25px;
+    height: 25px;
+}
+
+.delete-modal-content h3 {
+    margin-bottom: 12px;
+}
+
+.delete-modal-content p {
+    color: #9CA9BA;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.confirm-delete-btn {
+    background: #DC4545 !important;
+    color: #FFFFFF !important;
+}
+
+.confirm-delete-btn:hover {
+    background: #B93434 !important;
+}
+
+
+/* =========================================
+   STUDY OS INTRODUCTION
+========================================= */
+
+.intro-screen,
+.onboarding-screen {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: #10151F;
+    color: #FFFFFF;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.intro-top,
+.onboarding-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.app-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+
+.app-logo i {
+    color: #77A9F8;
+    width: 23px;
+}
+
+#skipIntro {
+    background: transparent;
+    border: none;
+    color: #9CA9BA;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 10px;
+}
+
+
+/* INTRO SLIDES */
+
+.intro-slides {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 35px 0;
+}
+
+.intro-slide {
+    display: none;
+    width: 100%;
+    text-align: center;
+    animation: introFade 0.4s ease;
+}
+
+.intro-slide.active {
+    display: block;
+}
+
+@keyframes introFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.intro-illustration {
+    width: 190px;
+    height: 190px;
+    margin: 0 auto 40px;
+    border-radius: 45px;
+    background: linear-gradient(145deg, #243B59, #1C2635);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #344B68;
+}
+
+.intro-illustration i {
+    width: 85px;
+    height: 85px;
+    color: #77A9F8;
+    stroke-width: 1.3;
+}
+
+.intro-label,
+.step-label {
+    color: #77A9F8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.intro-slide h1 {
+    font-size: clamp(30px, 8vw, 43px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+    font-weight: 800;
+}
+
+.intro-slide > p:last-child {
+    color: #9CA9BA;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+
+/* INTRO FOOTER */
+
+.intro-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+}
+
+.intro-indicators {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.intro-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 20px;
+    background: #394556;
+    transition: 0.3s;
+}
+
+.intro-dot.active {
+    width: 25px;
+    background: #77A9F8;
+}
+
+#nextIntro,
+#nextOnboarding,
+#finishOnboarding {
+    border: none;
+    background: #77A9F8;
+    color: #10151F;
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+#nextIntro i,
+#nextOnboarding i,
+#finishOnboarding i {
+    width: 17px;
+}
+
+
+/* =========================================
+   ONBOARDING
+========================================= */
+
+.onboarding-screen {
+    gap: 25px;
+}
+
+.onboarding-step-text {
+    color: #9CA9BA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.onboarding-progress {
+    width: 100%;
+    height: 5px;
+    background: #263243;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#onboardingProgressFill {
+    height: 100%;
+    width: 16.66%;
+    background: #77A9F8;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.onboarding-content {
+    flex: 1;
+    padding: 15px 0 30px;
+}
+
+.onboarding-step {
+    display: none;
+    animation: introFade 0.3s ease;
+}
+
+.onboarding-step.active {
+    display: block;
+}
+
+.step-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    background: #243B59;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.step-icon i {
+    width: 27px;
+    height: 27px;
+    color: #77A9F8;
+}
+
+.onboarding-step h1 {
+    font-size: 29px;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.step-description {
+    color: #9CA9BA;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+
+/* ONBOARDING INPUTS */
+
+.onboarding-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.onboarding-form label {
+    font-size: 13px;
+    color: #D5DCE6;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.onboarding-form input:not([type="checkbox"]),
+.onboarding-form select,
+.onboarding-form textarea {
+    width: 100%;
+    padding: 15px;
+    background: #1C2635;
+    border: 1px solid #344256;
+    border-radius: 12px;
+    color: #FFFFFF;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+}
+
+.onboarding-form input:focus,
+.onboarding-form select:focus,
+.onboarding-form textarea:focus {
+    border-color: #77A9F8;
+}
+
+.onboarding-form input::placeholder,
+.onboarding-form textarea::placeholder {
+    color: #718096;
+}
+
+.onboarding-form select {
+    appearance: auto;
+}
+
+.onboarding-form input[type="file"] {
+    font-size: 12px;
+}
+
+.onboarding-form small {
+    color: #8593A6;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: -3px;
+}
+
+
+/* INSTITUTION SELECTION */
+
+.institution-suggestions {
+    background: #1C2635;
+    border: 1px solid #344256;
+    border-radius: 14px;
+    padding: 15px;
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.institution-suggestions > p {
+    color: #77A9F8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.institution-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    margin: 0 !important;
+    cursor: pointer;
+}
+
+.institution-option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #77A9F8;
+}
+
+#selectedInstitutionCount {
+    color: #77A9F8;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+
+/* ONBOARDING NAVIGATION */
+
+.onboarding-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 15px;
+}
+
+#previousOnboarding {
+    border: 1px solid #344256;
+    background: #1C2635;
+    color: #FFFFFF;
+    padding: 14px 18px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+#previousOnboarding i {
+    width: 17px;
+}
+
+#nextOnboarding,
+#finishOnboarding {
+    margin-left: auto;
+}
+
+.onboarding-summary {
+    background: #1C2635;
+    border: 1px solid #344256;
+    border-radius: 15px;
+    padding: 20px;
+    color: #D5DCE6;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   EXAM COUNTDOWN
+========================================= */
+
+.exam-countdown-card {
+    background: linear-gradient(120deg, #243B59, #1C2635);
+    border: 1px solid #344B68;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.exam-countdown-card > p {
+    color: #AFC9ED;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.exam-countdown-card h2 {
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.exam-countdown-card span {
+    color: #A8B6C8;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 480px) {
+
+    .intro-screen,
+    .onboarding-screen {
+        padding: 20px;
+    }
+
+    .intro-illustration {
+        width: 155px;
+        height: 155px;
+        border-radius: 38px;
+        margin-bottom: 32px;
+    }
+
+    .intro-illustration i {
+        width: 70px;
+        height: 70px;
+    }
+
+    .onboarding-step h1 {
+        font-size: 26px;
+    }
+
+    .exam-countdown-card h2 {
+        font-size: 25px;
+    }
+}
+
+@media (min-width: 768px) {
+
+    .intro-screen,
+    .onboarding-screen {
+        padding: 35px 45px;
+    }
+
+    .onboarding-content {
+        padding-top: 25px;
+    }
+
+}
+
+
+/* =========================================
+   STUDY OS — BLUE THEME ENHANCEMENT
+========================================= */
+
+/* Main theme */
+:root {
+    --primary-blue: #3985F7;
+    --light-blue: #70AEFF;
+    --deep-blue: #102C52;
+    --blue-surface: #172F50;
+    --blue-border: #315783;
+}
+
+/* Introduction and onboarding backgrounds */
+.intro-screen,
+.onboarding-screen {
+    background: #0B192D;
+}
+
+/* Logo */
+.app-logo {
+    font-size: 17px;
+}
+
+.app-logo i {
+    color: var(--light-blue);
+    width: 27px;
+    height: 27px;
+}
+
+/* Introduction illustration */
+.intro-illustration {
+    width: 215px;
+    height: 215px;
+    background: linear-gradient(145deg, #17477F, #102C52);
+    border: 1px solid #3975B7;
+    border-radius: 48px;
+}
+
+.intro-illustration i {
+    color: #80B9FF;
+    width: 100px;
+    height: 100px;
+}
+
+/* Introduction text */
+.intro-slide h1 {
+    font-size: clamp(34px, 8vw, 47px);
+    line-height: 1.2;
+}
+
+.intro-slide > p:last-child {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* Buttons */
+#nextIntro,
+#nextOnboarding,
+#finishOnboarding {
+    background: var(--primary-blue);
+    color: #FFFFFF;
+    padding: 16px 25px;
+    font-size: 15px;
+    border-radius: 14px;
+}
+
+#nextIntro:hover,
+#nextOnboarding:hover,
+#finishOnboarding:hover {
+    background: #5598FF;
+}
+
+/* Indicators */
+.intro-dot.active {
+    background: var(--light-blue);
+}
+
+/* Onboarding icons */
+.step-icon {
+    width: 68px;
+    height: 68px;
+    background: #173D68;
+    border: 1px solid #315783;
+    border-radius: 20px;
+}
+
+.step-icon i {
+    width: 32px;
+    height: 32px;
+    color: #80B9FF;
+}
+
+/* Onboarding headings */
+.onboarding-step h1 {
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+.intro-label,
+.step-label {
+    color: #80B9FF;
+    font-size: 12px;
+}
+
+/* Inputs */
+.onboarding-form input:not([type="checkbox"]),
+.onboarding-form select,
+.onboarding-form textarea {
+    background: #142B47;
+    border: 1px solid #315783;
+    padding: 17px;
+    font-size: 15px;
+    border-radius: 14px;
+}
+
+.onboarding-form input:focus,
+.onboarding-form select:focus,
+.onboarding-form textarea:focus {
+    border-color: #70AEFF;
+    box-shadow: 0 0 0 3px rgba(57, 133, 247, 0.15);
+}
+
+/* Institution cards */
+.institution-suggestions {
+    background: #142B47;
+    border-color: #315783;
+    padding: 18px;
+    gap: 18px;
+}
+
+.institution-option {
+    font-size: 14px !important;
+}
+
+/* Progress indicator */
+.onboarding-progress {
+    height: 7px;
+    background: #203957;
+}
+
+#onboardingProgressFill {
+    background: #3985F7;
+}
+
+/* Back button */
+#previousOnboarding {
+    background: #142B47;
+    border-color: #315783;
+    padding: 16px 20px;
+}
+
+/* Countdown */
+.exam-countdown-card {
+    background: linear-gradient(120deg, #123F75, #102C52);
+    border-color: #315783;
+    padding: 28px;
+    border-radius: 22px;
+}
+
+
+/* =========================================
+   STUDY OS — DEFINITIVE BLUE THEME
+========================================= */
+
+body {
+    background: #071629 !important;
+    color: #F4F8FF;
+}
+
+.intro-screen,
+.onboarding-screen {
+    background: #071629 !important;
+    color: #F4F8FF !important;
+}
+
+/* Main blue surfaces */
+.intro-illustration,
+.step-icon {
+    background: linear-gradient(145deg, #164B88, #0D2D54) !important;
+    border: 1px solid #397EC5 !important;
+}
+
+/* Icons */
+.intro-illustration i,
+.step-icon i,
+.app-logo i {
+    color: #83BDFF !important;
+}
+
+/* Headings */
+.intro-slide h1,
+.onboarding-step h1 {
+    color: #F4F8FF !important;
+}
+
+/* Supporting text */
+.intro-slide > p:last-child,
+.step-description {
+    color: #B4C8E3 !important;
+}
+
+/* Labels */
+.intro-label,
+.step-label {
+    color: #83BDFF !important;
+}
+
+/* Primary buttons */
+#nextIntro,
+#nextOnboarding,
+#finishOnboarding {
+    background: #287CE0 !important;
+    color: #FFFFFF !important;
+    padding: 17px 27px !important;
+    font-size: 16px !important;
+    border-radius: 14px !important;
+}
+
+/* Back button */
+#previousOnboarding {
+    background: #142E4D !important;
+    color: #FFFFFF !important;
+    border: 1px solid #315783 !important;
+}
+
+/* Inputs */
+.onboarding-form input:not([type="checkbox"]),
+.onboarding-form select,
+.onboarding-form textarea {
+    background: #102B4B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #315783 !important;
+    padding: 17px !important;
+    font-size: 15px !important;
+}
+
+/* Institution selection */
+.institution-suggestions,
+.onboarding-summary {
+    background: #102B4B !important;
+    border: 1px solid #315783 !important;
+}
+
+/* Progress */
+.onboarding-progress {
+    background: #1C3553 !important;
+}
+
+#onboardingProgressFill {
+    background: #398BFA !important;
+}
+
+/* Slide indicators */
+.intro-dot {
+    background: #29415F !important;
+}
+
+.intro-dot.active {
+    background: #55A3FF !important;
+}
+
+/* Countdown */
+.exam-countdown-card {
+    background: linear-gradient(120deg, #164B88, #0D2D54) !important;
+    border: 1px solid #397EC5 !important;
+}
+
+/* Selected institution count */
+#selectedInstitutionCount {
+    color: #83BDFF !important;
+}
+

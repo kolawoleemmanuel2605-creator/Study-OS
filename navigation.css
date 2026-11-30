@@ -1,0 +1,153 @@
+/* =========================================
+   STUDY OS — NAVIGATION AND WORKSPACE
+========================================= */
+
+.app-container main[hidden],
+.workspace-pages[hidden],
+.workspace-page[hidden] {
+    display: none !important;
+}
+
+.workspace-pages {
+    min-height: 55vh;
+    padding-bottom: 24px;
+}
+
+.workspace-page {
+    width: 100%;
+    animation: workspacePageIn 0.22s ease-out;
+}
+
+@keyframes workspacePageIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.workspace-page-heading {
+    margin: 8px 0 26px;
+}
+
+.workspace-page-label {
+    color: #83BDFF;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.workspace-page-heading h1 {
+    color: #F4F8FF;
+    font-size: clamp(25px, 5vw, 34px);
+    margin-bottom: 10px;
+}
+
+.workspace-page-heading > p:last-child {
+    color: #B4C8E3;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 620px;
+}
+
+.workspace-page-content,
+.practice-choice-card {
+    background: #102B4B;
+    border: 1px solid #24496F;
+    border-radius: 18px;
+    padding: 22px;
+}
+
+.workspace-coming-soon {
+    color: #B4C8E3;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.back-home-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 24px;
+    padding: 13px 17px;
+    border: 1px solid #315783;
+    border-radius: 12px;
+    background: #142E4D;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.back-home-btn:active {
+    transform: scale(.98);
+}
+
+.feature[data-open-page] {
+    cursor: pointer;
+}
+
+.feature[data-open-page]:focus-visible,
+.back-home-btn:focus-visible {
+    outline: 3px solid #83BDFF;
+    outline-offset: 3px;
+}
+
+.practice-choice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.practice-choice-card {
+    min-width: 0;
+}
+
+.practice-choice-icon {
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #164B88;
+    color: #A8D2FF;
+    margin-bottom: 17px;
+}
+
+.practice-choice-card h2 {
+    color: #F4F8FF;
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.practice-choice-card p {
+    color: #B4C8E3;
+    font-size: 13px;
+    line-height: 1.55;
+    margin-bottom: 16px;
+}
+
+.choice-status {
+    color: #83BDFF;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+@media (max-width: 560px) {
+    .practice-choice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .workspace-page-content,
+    .practice-choice-card {
+        padding: 18px;
+    }
+}

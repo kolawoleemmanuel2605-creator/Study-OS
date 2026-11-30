@@ -1,0 +1,1202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10151F">
+
+    <title>Study OS — JAMB Edition</title>
+
+   <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="profile.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        [hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =================================
+         INTRODUCTION SLIDES
+    ================================== -->
+
+    <section class="intro-screen" id="introScreen">
+
+        <div class="intro-top">
+            <div class="app-logo">
+                <i data-lucide="graduation-cap"></i>
+                <span>STUDY OS</span>
+            </div>
+
+            <button type="button" id="skipIntro">
+                Skip
+            </button>
+        </div>
+
+        <div class="intro-slides">
+
+            <!-- SLIDE 1 -->
+
+            <div class="intro-slide active" data-slide="0">
+
+                <div class="intro-illustration">
+                    <i data-lucide="target"></i>
+                </div>
+
+                <p class="intro-label">YOUR JOURNEY STARTS HERE</p>
+
+                <h1>Your UTME journey, organised.</h1>
+
+                <p>
+                    A personal study environment designed to help
+                    you prepare for your 2027 UTME with direction
+                    and consistency.
+                </p>
+
+            </div>
+
+
+            <!-- SLIDE 2 -->
+
+            <div class="intro-slide" data-slide="1">
+
+                <div class="intro-illustration">
+                    <i data-lucide="book-open-check"></i>
+                </div>
+
+                <p class="intro-label">TAKE CONTROL</p>
+
+                <h1>Prepare with a clear plan.</h1>
+
+                <p>
+                    Organise your subjects, manage your study time,
+                    practise questions and monitor your progress.
+                </p>
+
+            </div>
+
+
+            <!-- SLIDE 3 -->
+
+            <div class="intro-slide" data-slide="2">
+
+                <div class="intro-illustration">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+
+                <p class="intro-label">BEYOND THE EXAMINATION</p>
+
+                <h1>Prepare for what comes next.</h1>
+
+                <p>
+                    Keep track of registration requirements,
+                    course choices, institutions, important
+                    documents and admission progress.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="intro-bottom">
+
+            <div class="intro-indicators">
+                <span class="intro-dot active" data-indicator="0"></span>
+                <span class="intro-dot" data-indicator="1"></span>
+                <span class="intro-dot" data-indicator="2"></span>
+            </div>
+
+            <button type="button" id="nextIntro">
+                Next
+                <i data-lucide="arrow-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         ONBOARDING
+    ================================== -->
+
+    <section class="onboarding-screen" id="onboardingScreen" hidden>
+
+        <div class="onboarding-header">
+
+            <div class="app-logo">
+                <i data-lucide="graduation-cap"></i>
+                <span>STUDY OS</span>
+            </div>
+
+            <span class="onboarding-step-text" id="onboardingStepText">
+                STEP 1 OF 6
+            </span>
+
+        </div>
+
+
+        <div class="onboarding-progress">
+            <div id="onboardingProgressFill"></div>
+        </div>
+
+
+        <div class="onboarding-content">
+
+
+            <!-- STEP 1: PROFILE -->
+
+            <div class="onboarding-step active" data-step="1">
+
+                <div class="step-icon">
+                    <i data-lucide="user-round"></i>
+                </div>
+
+                <p class="step-label">LET'S GET STARTED</p>
+
+                <h1>First, tell us about yourself.</h1>
+
+                <p class="step-description">
+                    We'll use these details to personalise
+                    your Study OS experience.
+                </p>
+
+
+                <div class="onboarding-form">
+
+                    <label for="candidateName">Full name</label>
+
+                    <input
+                        type="text"
+                        id="candidateName"
+                        name="candidateName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                    >
+
+
+                    <label for="candidateEmail">Email address (optional)</label>
+
+                    <input
+                        type="email"
+                        id="candidateEmail"
+                        name="candidateEmail"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                    >
+
+
+                    <label>Choose your avatar</label>
+                    <p class="avatar-picker-help">This avatar will appear on your dashboard and account.</p>
+                    <div class="avatar-picker" id="onboardingAvatarPicker">
+                        <button type="button" class="avatar-choice selected" data-avatar-choice="student" aria-pressed="true" aria-label="Student avatar"><i data-lucide="user-round"></i></button>
+                        <button type="button" class="avatar-choice" data-avatar-choice="atom" aria-pressed="false" aria-label="Science avatar"><i data-lucide="atom"></i></button>
+                        <button type="button" class="avatar-choice" data-avatar-choice="book" aria-pressed="false" aria-label="Book avatar"><i data-lucide="book-open"></i></button>
+                        <button type="button" class="avatar-choice" data-avatar-choice="bulb" aria-pressed="false" aria-label="Idea avatar"><i data-lucide="lightbulb"></i></button>
+                        <button type="button" class="avatar-choice" data-avatar-choice="rocket" aria-pressed="false" aria-label="Rocket avatar"><i data-lucide="rocket"></i></button>
+                        <button type="button" class="avatar-choice" data-avatar-choice="star" aria-pressed="false" aria-label="Star avatar"><i data-lucide="star"></i></button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 2: EXAMINATION -->
+
+            <div class="onboarding-step" data-step="2">
+
+                <div class="step-icon">
+                    <i data-lucide="calendar-days"></i>
+                </div>
+
+                <p class="step-label">YOUR EXAMINATION</p>
+
+                <h1>Let's set up your examination.</h1>
+
+                <p class="step-description">
+                    Tell us which examination you're preparing for.
+                </p>
+
+
+                <div class="onboarding-form">
+
+                    <label for="examYear">Examination year</label>
+
+                    <select id="examYear" name="examYear">
+                        <option value="2027" selected>2027</option>
+                    </select>
+
+
+                    <label for="examType">Examination type</label>
+
+                    <select id="examType" name="examType">
+                        <option value="UTME" selected>UTME</option>
+                    </select>
+
+
+                    <label for="examGoal">Your examination goal</label>
+
+                    <select id="examGoal" name="examGoal">
+                        <option value="university-admission" selected>
+                            Gain university admission
+                        </option>
+                    </select>
+
+
+                    <label for="examDate">Examination date</label>
+
+                    <input
+                        type="date"
+                        id="examDate"
+                        name="examDate"
+                    >
+
+                    <small>
+                        The official 2027 examination date will be
+                        added when confirmed by JAMB.
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 3: COURSE DISCOVERY -->
+
+            <div class="onboarding-step" data-step="3">
+
+                <div class="step-icon">
+                    <i data-lucide="book-marked"></i>
+                </div>
+
+                <p class="step-label">COURSE DISCOVERY</p>
+
+                <h1>What course interests you?</h1>
+
+                <p class="step-description">
+                    Choose a course you're considering.
+                    You can change this later.
+                </p>
+
+
+                <div class="onboarding-form">
+
+                    <label for="courseCategory">
+                        Preferred course category
+                    </label>
+
+                    <select id="courseCategory" name="courseCategory">
+
+                        <option value="">Select your department</option>
+                        <option value="arts">Arts</option>
+                        <option value="science">Science</option>
+                        <option value="commercial">Commercial</option>
+
+                    </select>
+
+
+                    <label for="preferredCourse">
+                        Preferred course
+                    </label>
+
+                    <input
+                        type="text"
+                        id="preferredCourse"
+                        name="preferredCourse"
+                        placeholder="e.g. Computer Science"
+                    >
+
+                    <small>
+                        Your course choice will help us guide you
+                        towards the appropriate UTME subject
+                        combination and admission requirements.
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 4: INSTITUTION SELECTION -->
+
+            <div class="onboarding-step" data-step="4">
+
+                <div class="step-icon">
+                    <i data-lucide="landmark"></i>
+                </div>
+
+                <p class="step-label">INSTITUTION PREFERENCES</p>
+
+                <h1>Where would you like to study?</h1>
+
+                <p class="step-description">
+                    Select one or more institutions you're considering.
+                    You can also search for other institutions.
+                </p>
+
+
+                <div class="onboarding-form">
+
+                    <label for="institutionSearch">
+                        Search institutions
+                    </label>
+
+                    <input
+                        type="search"
+                        id="institutionSearch"
+                        placeholder="Search university or institution..."
+                    >
+
+
+                    <div class="institution-suggestions">
+
+                        <p>POPULAR SUGGESTIONS</p>
+
+                        <label class="institution-option">
+                            <input
+                                type="checkbox"
+                                name="institutions"
+                                value="University of Lagos"
+                            >
+                            <span>University of Lagos (UNILAG)</span>
+                        </label>
+
+
+                        <label class="institution-option">
+                            <input
+                                type="checkbox"
+                                name="institutions"
+                                value="University of Ibadan"
+                            >
+                            <span>University of Ibadan (UI)</span>
+                        </label>
+
+
+                        <label class="institution-option">
+                            <input
+                                type="checkbox"
+                                name="institutions"
+                                value="Lagos State University"
+                            >
+                            <span>Lagos State University (LASU)</span>
+                        </label>
+
+
+                        <label class="institution-option">
+                            <input
+                                type="checkbox"
+                                name="institutions"
+                                value="Obafemi Awolowo University"
+                            >
+                            <span>Obafemi Awolowo University (OAU)</span>
+                        </label>
+
+
+                        <label class="institution-option">
+                            <input
+                                type="checkbox"
+                                name="institutions"
+                                value="Olabisi Onabanjo University"
+                            >
+                            <span>Olabisi Onabanjo University (OOU)</span>
+                        </label>
+
+
+                        <label class="institution-option">
+                            <input
+                                type="checkbox"
+                                name="institutions"
+                                value="Osun State University"
+                            >
+                            <span>Osun State University (UNIOSUN)</span>
+                        </label>
+
+                    </div>
+
+
+                    <div id="institutionSearchResults"></div>
+
+                    <p id="selectedInstitutionCount">
+                        0 institutions selected
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 5: O'LEVEL READINESS -->
+
+            <div class="onboarding-step" data-step="5">
+
+                <div class="step-icon">
+                    <i data-lucide="file-check"></i>
+                </div>
+
+                <p class="step-label">ACADEMIC READINESS</p>
+
+                <h1>What's your O'Level status?</h1>
+
+                <p class="step-description">
+                    This helps us understand your admission readiness.
+                </p>
+
+
+                <div class="onboarding-form">
+
+                    <label for="olevelStatus">
+                        O'Level examination status
+                    </label>
+
+                    <select id="olevelStatus" name="olevelStatus">
+
+                        <option value="">Select your status</option>
+
+                        <option value="not-written">
+                            I have not written my O'Level examination
+                        </option>
+
+                        <option value="awaiting-result">
+                            I am awaiting my result
+                        </option>
+
+                        <option value="one-sitting">
+                            I have my result — one sitting
+                        </option>
+
+                        <option value="two-sittings">
+                            I have my result — two sittings
+                        </option>
+
+                    </select>
+
+
+                    <label for="olevelExam">
+                        O'Level examination body
+                    </label>
+
+                    <select id="olevelExam" name="olevelExam">
+
+                        <option value="">Select examination body</option>
+                        <option value="WAEC">WAEC</option>
+                        <option value="NECO">NECO</option>
+                        <option value="NABTEB">NABTEB</option>
+                        <option value="other">Other</option>
+
+                    </select>
+
+
+                    <label for="olevelSubjects">
+                        Subjects you are taking or have taken
+                    </label>
+
+                    <textarea
+                        id="olevelSubjects"
+                        name="olevelSubjects"
+                        rows="4"
+                        placeholder="e.g. English, Mathematics, Physics, Chemistry..."
+                    ></textarea>
+
+                    <small>
+                        We'll help you check the relevant subject
+                        and admission requirements for your course.
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 6: STUDY PREFERENCES -->
+
+            <div class="onboarding-step" data-step="6">
+
+                <div class="step-icon">
+                    <i data-lucide="clock"></i>
+                </div>
+
+                <p class="step-label">YOUR STUDY ROUTINE</p>
+
+                <h1>How do you prefer to prepare?</h1>
+
+                <p class="step-description">
+                    We'll use your answers to organise your study experience.
+                </p>
+
+
+                <div class="onboarding-form">
+
+                    <label for="dailyStudyTime">
+                        How much time can you study daily?
+                    </label>
+
+                    <select id="dailyStudyTime" name="dailyStudyTime">
+
+                        <option value="">Select available time</option>
+                        <option value="1">1 hour</option>
+                        <option value="2">2 hours</option>
+                        <option value="3" selected>3 hours</option>
+                        <option value="4">4 hours</option>
+                        <option value="5">5 hours</option>
+                        <option value="6">6 hours or more</option>
+
+                    </select>
+
+
+                    <label for="preparationLevel">
+                        How would you describe your preparation?
+                    </label>
+
+                    <select id="preparationLevel" name="preparationLevel">
+
+                        <option value="">Select your level</option>
+                        <option value="beginner">Just getting started</option>
+                        <option value="intermediate">I have started preparing</option>
+                        <option value="advanced">I am already well prepared</option>
+
+                    </select>
+
+
+                    <label for="guidancePreference">
+                        How much guidance would you prefer?
+                    </label>
+
+                    <select id="guidancePreference" name="guidancePreference">
+
+                        <option value="full" selected>
+                            Full guidance
+                        </option>
+
+                        <option value="moderate">
+                            Moderate guidance
+                        </option>
+
+                        <option value="minimal">
+                            Minimal guidance
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- COMPLETION SCREEN -->
+
+            <div class="onboarding-step" data-step="complete">
+
+                <div class="step-icon">
+                    <i data-lucide="check-circle"></i>
+                </div>
+
+                <p class="step-label">SETUP COMPLETE</p>
+
+                <h1>You're ready to begin.</h1>
+
+                <p class="step-description">
+                    Your Study OS environment is ready.
+                    Your preparation starts here.
+                </p>
+
+                <div class="onboarding-summary" id="onboardingSummary">
+                    <!-- Summary will be generated by JavaScript -->
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ONBOARDING NAVIGATION -->
+
+        <div class="onboarding-navigation">
+
+            <button type="button" id="previousOnboarding" hidden>
+                <i data-lucide="arrow-left"></i>
+                Back
+            </button>
+
+            <button type="button" id="nextOnboarding">
+                Continue
+                <i data-lucide="arrow-right"></i>
+            </button>
+
+            <button type="button" id="finishOnboarding" hidden>
+                Enter Study OS
+                <i data-lucide="arrow-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         MAIN APPLICATION / DASHBOARD
+    ================================== -->
+
+    <div class="app-container" id="appContainer" hidden>
+
+        <!-- PERSONAL HEADER -->
+
+        <header class="header">
+
+            <div class="greeting">
+
+                <p>WELCOME BACK</p>
+
+                <h2 id="userGreeting">
+                    Welcome to Study OS
+                </h2>
+
+                <span>Ready to make progress today?</span>
+
+            </div>
+
+
+            <!-- DESKTOP SIDEBAR -->
+
+            <aside class="sidebar" id="sidebar">
+
+                <nav class="sidebar-nav">
+
+                    <a href="#" class="sidebar-link active" data-page="home">
+                        <i data-lucide="house"></i>
+                        <span class="sidebar-text">Dashboard</span>
+                    </a>
+
+                    <a href="#" class="sidebar-link" data-page="planner">
+                        <i data-lucide="calendar-days"></i>
+                        <span class="sidebar-text">Study Planner</span>
+                    </a>
+
+                    <a href="#" class="sidebar-link" data-page="practice-study">
+                        <i data-lucide="book-open"></i>
+                        <span class="sidebar-text">Practice &amp; Study</span>
+                    </a>
+
+                    <a href="#" class="sidebar-link" data-page="quiz-centre">
+                        <i data-lucide="chart-no-axes-combined"></i>
+                        <span class="sidebar-text">Quiz Centre</span>
+                    </a>
+
+                    <a href="#" class="sidebar-link" data-page="jamb-guide">
+                        <i data-lucide="graduation-cap"></i>
+                        <span class="sidebar-text">JAMB Guide</span>
+                    </a>
+
+                </nav>
+
+
+                <div class="sidebar-bottom">
+
+                    <a href="#" class="sidebar-link" data-page="account">
+                        <i data-lucide="user-round"></i>
+                        <span class="sidebar-text">Account Centre</span>
+                    </a>
+
+                    <a href="#" class="sidebar-link" data-page="settings">
+                        <i data-lucide="settings"></i>
+                        <span class="sidebar-text">Settings</span>
+                    </a>
+
+                </div>
+
+            </aside>
+
+
+            <button
+                class="profile-avatar"
+                id="openAccount"
+                aria-label="Open account"
+            >
+                EM
+            </button>
+
+        </header>
+
+
+        <main>
+
+            <!-- EXAM COUNTDOWN -->
+
+            <section class="exam-countdown-card" id="examCountdownCard">
+
+                <p>YOUR 2027 UTME COUNTDOWN</p>
+
+                <h2 id="examCountdown">
+                    Date not confirmed
+                </h2>
+
+                <span id="examCountdownMessage">
+                    Your examination date will appear here when confirmed.
+                </span>
+
+            </section>
+
+
+            <!-- OVERALL STUDY PROGRESS -->
+
+            <section class="progress-card" id="overallProgressCard">
+
+                <p>OVERALL STUDY PROGRESS</p>
+
+                <h1 id="overallProgressPercent">0%</h1>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="overallProgressFill"></div>
+                </div>
+
+                <span id="overallProgressText">
+                    No study tasks completed yet
+                </span>
+
+            </section>
+
+
+            <!-- TODAY'S STUDY TIME -->
+
+            <section class="study-time-card">
+
+                <div class="study-time-info">
+
+                    <p class="section-label">TODAY'S STUDY TIME</p>
+
+                    <h2 id="studyTime">0h 00m</h2>
+
+                    <p class="study-target">
+                        of <span id="dailyTarget">3 hours</span> daily target
+                    </p>
+
+                    <button class="change-target-btn" id="openTargetModal">
+                        Change daily target
+                    </button>
+
+                    <span class="study-percentage" id="studyPercentage">
+                        0% completed
+                    </span>
+
+                </div>
+
+
+                <div class="progress-ring">
+
+                    <svg viewBox="0 0 120 120">
+
+                        <circle
+                            class="ring-background"
+                            cx="60"
+                            cy="60"
+                            r="50"
+                        />
+
+                        <circle
+                            class="ring-progress"
+                            cx="60"
+                            cy="60"
+                            r="50"
+                        />
+
+                    </svg>
+
+                    <div class="ring-text">
+                        <strong id="ringPercent">0%</strong>
+                        <span>TODAY</span>
+                    </div>
+
+                </div>
+
+
+                <div class="study-actions">
+
+                    <button class="start-study-btn">
+                        ▶ Start Studying
+                    </button>
+
+                    <button class="history-btn" id="openHistory">
+                        <span>◷</span> Study History
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- TODAY'S FOCUS -->
+
+            <section class="focus">
+
+                <h3>Today's Focus</h3>
+
+                <p>Choose a subject and start learning.</p>
+
+                <span>CONTINUE LEARNING →</span>
+
+            </section>
+
+
+            <!-- WORKSPACE -->
+
+            <section class="workspace">
+
+                <h3>Your Workspace</h3>
+
+                <div class="feature-grid">
+
+                    <div class="feature" data-open-page="planner" role="button" tabindex="0" aria-label="Open Study Planner">
+                        <span>01</span>
+                        <h4>Study Planner</h4>
+                        <p>Organise your study schedule</p>
+                    </div>
+
+                    <div class="feature" data-open-page="practice-study" role="button" tabindex="0" aria-label="Open Practice and Study">
+                        <span>02</span>
+                        <h4>Practice &amp; Study</h4>
+                        <p>Learn in Study Mode or test yourself</p>
+                    </div>
+
+                    <div class="feature" data-open-page="quiz-centre" role="button" tabindex="0" aria-label="Open Quiz Centre">
+                        <span>03</span>
+                        <h4>Quiz Centre</h4>
+                        <p>Practise and test your knowledge</p>
+                    </div>
+
+                    <div class="feature" data-open-page="my-notes" role="button" tabindex="0" aria-label="Open My Notes">
+                        <span>04</span>
+                        <h4>My Notes</h4>
+                        <p>Save important study notes</p>
+                    </div>
+
+                    <div class="feature" data-open-page="jamb-guide" role="button" tabindex="0" aria-label="Open JAMB Guide">
+                        <span>05</span>
+                        <h4>JAMB Guide</h4>
+                        <p>Registration and admission guidance</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- WORKSPACE DESTINATION SCREENS -->
+
+        <section class="workspace-pages" id="workspacePages" hidden aria-live="polite">
+
+            <section class="workspace-page" data-workspace-page="planner" hidden>
+                <div class="workspace-page-heading">
+                    <p class="workspace-page-label">YOUR WORKSPACE</p>
+                    <h1>Study Planner</h1>
+                    <p>Organise your study schedule and keep track of what you need to cover.</p>
+                </div>
+                <div class="workspace-page-content">
+                    <p class="workspace-coming-soon">The planner tools will be built here next.</p>
+                </div>
+                <button type="button" class="back-home-btn" data-back-home><i data-lucide="arrow-left"></i> Back to Home</button>
+            </section>
+
+            <section class="workspace-page" data-workspace-page="practice-study" hidden>
+                <div class="workspace-page-heading">
+                    <p class="workspace-page-label">LEARN AND PREPARE</p>
+                    <h1>Practice &amp; Study</h1>
+                    <p>Choose how you want to work on your UTME preparation.</p>
+                </div>
+                <div class="practice-choice-grid">
+                    <article class="practice-choice-card">
+                        <span class="practice-choice-icon"><i data-lucide="book-open-check"></i></span>
+                        <h2>Study Mode</h2>
+                        <p>Learn topics with explanations and guided examples.</p>
+                        <span class="choice-status">Study experience</span>
+                    </article>
+                    <article class="practice-choice-card">
+                        <span class="practice-choice-icon"><i data-lucide="clipboard-check"></i></span>
+                        <h2>Practice Exam</h2>
+                        <p>Attempt exam-style questions and review your performance.</p>
+                        <span class="choice-status">Exam practice</span>
+                    </article>
+                </div>
+                <button type="button" class="back-home-btn" data-back-home><i data-lucide="arrow-left"></i> Back to Home</button>
+            </section>
+
+            <section class="workspace-page" data-workspace-page="quiz-centre" hidden>
+                <div class="workspace-page-heading">
+                    <p class="workspace-page-label">TEST YOUR KNOWLEDGE</p>
+                    <h1>Quiz Centre</h1>
+                    <p>Practise questions and check what you have learned.</p>
+                </div>
+                <div class="workspace-page-content"><p class="workspace-coming-soon">The quiz tools will be built here next.</p></div>
+                <button type="button" class="back-home-btn" data-back-home><i data-lucide="arrow-left"></i> Back to Home</button>
+            </section>
+
+            <section class="workspace-page" data-workspace-page="my-notes" hidden>
+                <div class="workspace-page-heading">
+                    <p class="workspace-page-label">YOUR STUDY MATERIAL</p>
+                    <h1>My Notes</h1>
+                    <p>Keep important study notes organised in one place.</p>
+                </div>
+                <div class="workspace-page-content"><p class="workspace-coming-soon">The notes editor and saved notes will be built here next.</p></div>
+                <button type="button" class="back-home-btn" data-back-home><i data-lucide="arrow-left"></i> Back to Home</button>
+            </section>
+
+            <section class="workspace-page" data-workspace-page="jamb-guide" hidden>
+                <div class="workspace-page-heading">
+                    <p class="workspace-page-label">ADMISSION SUPPORT</p>
+                    <h1>JAMB Guide</h1>
+                    <p>Find guidance for UTME registration, examinations and admission.</p>
+                </div>
+                <div class="workspace-page-content"><p class="workspace-coming-soon">The JAMB guidance resources will be organised here next.</p></div>
+                <button type="button" class="back-home-btn" data-back-home><i data-lucide="arrow-left"></i> Back to Home</button>
+            </section>
+
+            <section class="workspace-page" data-workspace-page="account" hidden>
+                <div class="workspace-page-heading">
+                    <p class="workspace-page-label">PERSONAL SETTINGS</p>
+                    <h1>Account Centre</h1>
+                    <p>Review the profile information saved for your Study OS account.</p>
+                </div>
+                <div class="account-details-card">
+                    <div class="account-profile-heading">
+                        <div class="account-avatar-small" id="accountAvatarSmall">ST</div>
+                        <div><h2 id="accountDisplayName">Your profile</h2><p id="accountDisplayEmail">No email saved</p></div>
+                    </div>
+                    <div class="account-details-list" id="accountDetailsList"></div>
+                    <button type="button" class="edit-profile-btn" id="openEditProfile"><i data-lucide="pencil"></i> Edit Profile</button>
+                </div>
+                <button type="button" class="back-home-btn" data-back-home><i data-lucide="arrow-left"></i> Back to Home</button>
+            </section>
+
+        </section>
+
+
+        <!-- EDIT PROFILE MODAL -->
+        <div class="edit-profile-modal" id="editProfileModal" hidden>
+            <div class="edit-profile-panel" role="dialog" aria-modal="true" aria-labelledby="editProfileTitle">
+                <div class="edit-profile-top">
+                    <div><p class="workspace-page-label">ACCOUNT SETTINGS</p><h2 id="editProfileTitle">Edit Profile</h2></div>
+                    <button type="button" class="edit-profile-close" id="closeEditProfile" aria-label="Close">&times;</button>
+                </div>
+                <form id="editProfileForm">
+                    <label for="editFullName">Full name</label>
+                    <input type="text" id="editFullName" required>
+                    <label for="editEmail">Email address</label>
+                    <input type="email" id="editEmail" placeholder="Optional">
+                    <label>Choose avatar</label>
+                    <div class="avatar-picker" id="editAvatarPicker">
+                        <button type="button" class="avatar-choice" data-edit-avatar-choice="student" aria-pressed="false" aria-label="Student avatar"><i data-lucide="user-round"></i></button>
+                        <button type="button" class="avatar-choice" data-edit-avatar-choice="atom" aria-pressed="false" aria-label="Science avatar"><i data-lucide="atom"></i></button>
+                        <button type="button" class="avatar-choice" data-edit-avatar-choice="book" aria-pressed="false" aria-label="Book avatar"><i data-lucide="book-open"></i></button>
+                        <button type="button" class="avatar-choice" data-edit-avatar-choice="bulb" aria-pressed="false" aria-label="Idea avatar"><i data-lucide="lightbulb"></i></button>
+                        <button type="button" class="avatar-choice" data-edit-avatar-choice="rocket" aria-pressed="false" aria-label="Rocket avatar"><i data-lucide="rocket"></i></button>
+                        <button type="button" class="avatar-choice" data-edit-avatar-choice="star" aria-pressed="false" aria-label="Star avatar"><i data-lucide="star"></i></button>
+                    </div>
+                    <label for="editDepartment">Department</label>
+                    <select id="editDepartment">
+                        <option value="">Select department</option>
+                        <option value="arts">Arts</option><option value="science">Science</option><option value="commercial">Commercial</option>
+                    </select>
+                    <label for="editCourse">Preferred course</label>
+                    <input type="text" id="editCourse" placeholder="e.g. Computer Science">
+                    <label for="editExamDate">Examination date</label>
+                    <input type="date" id="editExamDate">
+                    <label for="editDailyTarget">Daily study target</label>
+                    <select id="editDailyTarget">
+                        <option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="5">5 hours</option><option value="6">6 hours</option>
+                    </select>
+                    <div class="edit-profile-actions">
+                        <button type="button" id="cancelEditProfile">Cancel</button>
+                        <button type="submit" class="save-profile-btn">Save Changes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+
+        <!-- DAILY TARGET MODAL -->
+
+        <div class="target-modal" id="targetModal">
+
+            <div class="target-modal-content">
+
+                <h3>Daily Study Target</h3>
+
+                <p>Rotate the dials to set your daily target.</p>
+
+                <div class="target-dials">
+
+                    <div class="dial-group">
+
+                        <svg
+                            class="rotary-dial"
+                            id="hoursDial"
+                            viewBox="0 0 160 160"
+                            role="slider"
+                            tabindex="0"
+                            aria-label="Hours"
+                            aria-valuemin="0"
+                            aria-valuemax="23"
+                        ></svg>
+
+                        <label>HOURS</label>
+
+                    </div>
+
+
+                    <div class="dial-group">
+
+                        <svg
+                            class="rotary-dial"
+                            id="minutesDial"
+                            viewBox="0 0 160 160"
+                            role="slider"
+                            tabindex="0"
+                            aria-label="Minutes"
+                            aria-valuemin="0"
+                            aria-valuemax="59"
+                        ></svg>
+
+                        <label>MINUTES</label>
+
+                    </div>
+
+                </div>
+
+
+                <div class="target-modal-actions">
+
+                    <button id="cancelTarget">Cancel</button>
+
+                    <button id="saveTarget">Save Target</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- STUDY HISTORY MODAL -->
+
+        <div class="target-modal" id="historyModal">
+
+            <div class="target-modal-content">
+
+                <h3>Study History</h3>
+
+                <div id="historyList"></div>
+
+                <div class="target-modal-actions">
+                    <button id="closeHistory">Close</button>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- DELETE SESSION CONFIRMATION MODAL -->
+
+        <div class="target-modal" id="deleteConfirmModal">
+
+            <div class="target-modal-content delete-modal-content">
+
+                <div class="delete-modal-icon">
+                    <i data-lucide="trash-2"></i>
+                </div>
+
+                <h3>Delete Study Session?</h3>
+
+                <p>
+                    Are you sure you want to delete this study session?
+                    This action cannot be undone.
+                </p>
+
+                <div class="target-modal-actions">
+
+                    <button id="cancelDelete">
+                        Cancel
+                    </button>
+
+                    <button id="confirmDelete" class="confirm-delete-btn">
+                        Delete
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BOTTOM NAVIGATION -->
+
+        <nav class="bottom-nav">
+
+            <a href="#" class="nav-item active" data-page="home">
+                <i data-lucide="house"></i>
+                <small>Home</small>
+            </a>
+
+            <a href="#" class="nav-item" data-page="planner">
+                <i data-lucide="calendar-days"></i>
+                <small>Planner</small>
+            </a>
+
+            <a href="#" class="nav-item" data-page="practice-study">
+                <i data-lucide="book-open"></i>
+                <small>Practice</small>
+            </a>
+
+            <a href="#" class="nav-item" data-page="quiz-centre">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <small>Quizzes</small>
+            </a>
+
+            <a href="#" class="nav-item" data-page="jamb-guide">
+                <i data-lucide="graduation-cap"></i>
+                <small>JAMB Guide</small>
+            </a>
+
+        </nav>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+            STUDY OS • JAMB EDITION
+        </footer>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="app.js"></script>
+<script src="navigation.js"></script>
+<script src="profile.js"></script><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page title</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+</body>
+</html>
+
+
+
+
+
